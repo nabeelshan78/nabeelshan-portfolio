@@ -29,7 +29,7 @@ export const certificates: Certificate[] = [
     title: 'Deep Learning Specialization',
     issuer: 'DeepLearning.AI',
     date: '2025',
-    url: 'https://www.coursera.org/account/accomplishments/specialization/certificate/T8EI8I4UGWVX',
+    url: 'https://www.coursera.org/account/accomplishments/specialization/certificate/LI6D8T0TF23F',
     description: 'Advanced mastery of deep neural network architectures, optimization strategies, and deployment configurations. Cover mathematical derivations, vectorized implementations, and foundational frameworks for computer vision, generative AI, and natural language processing.',
     imageUrl: '/certificates/dl_specialization.png',
     courses: [

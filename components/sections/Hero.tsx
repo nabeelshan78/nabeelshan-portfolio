@@ -66,7 +66,7 @@ const Hero = () => {
                 B.E. Software Engineering • <span style={{ color: 'var(--text-primary)' }}>NUST</span>, Islamabad
               </span>
               <span style={{ fontSize: 'var(--text-sm)', color: 'var(--text-secondary)' }}>
-                Current MITACS Globalink Research Intern • <span style={{ color: 'var(--text-primary)' }}>University of Calgary</span>
+                Mitacs Globalink Research Intern (2026) • <span style={{ color: 'var(--text-primary)' }}>University of Calgary</span>
               </span>
             </div>
 

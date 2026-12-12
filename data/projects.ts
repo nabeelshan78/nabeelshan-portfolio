@@ -150,7 +150,7 @@ export const projects: Project[] = [
     "React"
   ],
   "categories": ["RAG & Agentic AI"],
-  "githubLink": "https://github.com/nabeelshan78/pharma_sop_rag_fasa",
+  "githubLink": "https://github.com/nabeelshan78/pharma_sop_rag_fasa_v2",
   "liveDemoLink": "",
   'thumbnailUrl': "thumbnails/fasa_architecture.png",
   "metrics": [

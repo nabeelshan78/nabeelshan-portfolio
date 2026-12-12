@@ -11,14 +11,14 @@ const Experience = () => {
           {/* MITACS Globalink */}
           <div className="timeline-item">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.375rem' }}>
-              <h3 style={{ fontSize: 'var(--text-md)', margin: 0, color: 'var(--text-heading)' }}>MITACS Globalink Research Intern</h3>
+              <h3 style={{ fontSize: 'var(--text-md)', margin: 0, color: 'var(--text-heading)' }}>Mitacs Globalink Research Intern</h3>
               <span className="text-mono" style={{ fontSize: 'var(--text-xs)', color: 'var(--text-tertiary)' }}>Jul 2026 – Oct 2026</span>
             </div>
             <p style={{ fontWeight: 500, color: 'var(--text-primary)', marginBottom: '0.5rem', fontSize: 'var(--text-sm)' }}>
               University of Calgary <span style={{ color: 'var(--text-tertiary)', fontWeight: 400 }}>• Alberta, Canada</span>
             </p>
             <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-sm)', lineHeight: 1.7 }}>
-              Currently completing a fully-funded research internship, architecting four parallel VLM adaptation pipelines over Qwen3-VL at 2B, 4B and 8B via two-phase LoRA SFT then GRPO against code-computed rewards. Designing the reward schemas, and measuring accuracy against latency and cost across the three scales to find where capability stops paying for inference.
+              Completed a fully funded research internship on post-training vision-language models for construction-safety inspection. Built a LoRA SFT → GRPO pipeline for Qwen3-VL at 2B, 4B and 8B on UCalgary's ARC cluster, and designed a verifiable reward (format, rule identification, grounding, explanation) that I tested against degenerate strategies before training. GRPO raised recall by 17–22 points and F1 at every model size, while per-rule analysis showed the gain was concentrated in the most common safety rule. Resulted in a manuscript submitted to the ASCE Journal of Construction Engineering and Management.
             </p>
           </div>
 

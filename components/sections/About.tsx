@@ -28,7 +28,7 @@ const About = () => {
 
             {/* Paragraph 4: Current work */}
             <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem', lineHeight: 1.8 }}>
-              I am currently pursuing a B.E. in Software Engineering at NUST, Islamabad, alongside a fully funded MITACS Globalink Research Internship at the University of Calgary, where I architect parallel vision-language adaptation pipelines over Qwen3-VL using two-phase LoRA SFT and GRPO, design multi-component reward functions, and build the evaluation infrastructure for a multi-agent system powering real-time hazard assistance in construction.
+              I am currently pursuing a B.E. in Software Engineering at NUST, Islamabad. In 2026 I completed a fully funded Mitacs Globalink Research Internship at the University of Calgary, where we studied whether supervised fine-tuning followed by GRPO improves vision-language models (Qwen3-VL, 2B to 8B) for construction-safety inspection. I built the training and evaluation pipeline and designed and stress-tested the reward; the work is now a manuscript submitted to the ASCE Journal of Construction Engineering and Management.
             </p>
 
             {/* Paragraph 5: The ask */}

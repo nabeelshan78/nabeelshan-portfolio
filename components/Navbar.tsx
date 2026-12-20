@@ -6,7 +6,7 @@ const navItems = [
   { id: 'hero', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'experience', label: 'Experience' },
-  { id: 'publications', label: 'Publications' },
+  { id: 'publications', label: 'Manuscripts' },
   // { id: 'research', label: 'Research' },
   { id: 'implementations', label: 'Implementations' },
   { id: 'projects', label: 'Projects' },

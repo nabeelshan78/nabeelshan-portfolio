@@ -3,7 +3,7 @@ const Publications = () => {
     <section className="section" id="publications">
       <div className="container">
         <span className="section-label">Research</span>
-        <h2 className="section-title">Publications</h2>
+        <h2 className="section-title">Manuscripts</h2>
 
         <div className="pub-card">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.75rem' }}>
